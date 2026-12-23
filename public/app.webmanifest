@@ -1,0 +1,17 @@
+{
+  "name": "Caribbean Trader",
+  "short_name": "Trader",
+  "description": "Captain one ship in 1672: buy cheap, sail, sell dear, and become a Merchant Prince.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#1a6488",
+  "theme_color": "#12323f",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/full-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
